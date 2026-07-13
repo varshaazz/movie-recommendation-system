@@ -1,0 +1,137 @@
+/* ============================================================
+   CineIQ — Movie Recommendation & Analytics Platform Styles
+   ============================================================ */
+
+:root {
+    --accent: #E50914;
+    --accent-2: #8E2DE2;
+    --card-radius: 14px;
+}
+
+/* Hide default Streamlit chrome for a cleaner "app" feel */
+#MainMenu, footer {visibility: hidden;}
+
+/* ---------- KPI Cards ---------- */
+.kpi-card {
+    background: linear-gradient(145deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: var(--card-radius);
+    padding: 18px 20px;
+    height: 100%;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.kpi-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.35);
+}
+.kpi-label {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    opacity: 0.65;
+    margin-bottom: 6px;
+}
+.kpi-value {
+    font-size: 1.65rem;
+    font-weight: 700;
+    line-height: 1.15;
+}
+.kpi-icon {
+    font-size: 1.4rem;
+    margin-bottom: 4px;
+}
+
+/* ---------- Movie Cards ---------- */
+.movie-card {
+    background: linear-gradient(160deg, rgba(255,255,255,0.06), rgba(255,255,255,0.015));
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: var(--card-radius);
+    padding: 14px;
+    height: 100%;
+    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+.movie-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 28px rgba(229,9,20,0.25);
+    border-color: rgba(229,9,20,0.4);
+}
+.movie-title {
+    font-weight: 700;
+    font-size: 1.02rem;
+    margin: 8px 0 2px 0;
+    line-height: 1.25;
+}
+.movie-meta {
+    font-size: 0.80rem;
+    opacity: 0.7;
+    margin-bottom: 6px;
+}
+.movie-overview {
+    font-size: 0.82rem;
+    opacity: 0.85;
+    line-height: 1.4;
+}
+.rating-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    color: white;
+    font-weight: 700;
+    font-size: 0.78rem;
+    padding: 3px 9px;
+    border-radius: 20px;
+}
+.genre-pill {
+    display: inline-block;
+    background: rgba(255,255,255,0.09);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 20px;
+    font-size: 0.72rem;
+    padding: 2px 10px;
+    margin: 2px 3px 0 0;
+}
+
+/* ---------- Insight Cards ---------- */
+.insight-card {
+    background: linear-gradient(160deg, rgba(142,45,226,0.10), rgba(255,255,255,0.02));
+    border: 1px solid rgba(142,45,226,0.25);
+    border-radius: var(--card-radius);
+    padding: 16px 18px;
+    margin-bottom: 12px;
+}
+.insight-title {
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+.insight-text {
+    font-size: 0.9rem;
+    opacity: 0.9;
+    line-height: 1.5;
+}
+
+/* ---------- Section headers ---------- */
+.section-header {
+    font-size: 1.4rem;
+    font-weight: 800;
+    margin: 6px 0 14px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid rgba(229,9,20,0.4);
+}
+
+/* ---------- Empty state ---------- */
+.empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    opacity: 0.7;
+}
+.empty-state-icon {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+/* ---------- Reason tag ---------- */
+.reason-tag {
+    font-size: 0.78rem;
+    opacity: 0.75;
+    font-style: italic;
+    margin-top: 6px;
+}
